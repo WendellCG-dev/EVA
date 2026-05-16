@@ -1,0 +1,54 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Pp]ublish/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.ide/
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+# Restore-generated project files
+*.nuget.props
+*.nuget.targets
+
+# Logs
+*.log
+[Ll]ogs/
+
+# Web static/vendor bundles
+API/Content/bootstrap*
+API/Scripts/bootstrap*
+API/Scripts/jquery*
+API/Scripts/modernizr*
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE / archives
+.idea/
+*.zip
+*.7z
+*.rar
+
+# Local Gradle caches (MAUI / AndroidNav)
+.gradle/
+.gradle-local/
+.gradle-user-home/
+
+# Local debug captures
+FrontEnd/Eva/_debug/
+
